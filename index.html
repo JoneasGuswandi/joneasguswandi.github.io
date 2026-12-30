@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Lulurasa, lulur dan pijat tradisional di Yogyakarta</title>
+<meta name="description" content="Lulur, pijat dan mandi rempah tradisional di Yogyakarta. Contoh website untuk usaha fiktif.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Yeseva+One&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="splash" aria-hidden="true"><i></i></div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#beranda">Lulurasa</a>
+  <button id="menu" type="button" aria-expanded="false">Menu</button>
+  <nav aria-label="Menu utama"><a href="#perawatan">Perawatan</a><a href="#bahan">Bahan</a><a href="#alur">Alur</a><a href="#promo">Promo</a><a href="#tanya">Tanya jawab</a></nav>
+</div></header>
+
+<main>
+<section class="hero" id="beranda"><div class="wrap">
+  <div>
+    <h1>Lulur kunyit, ditumbuk pagi ini</h1>
+    <p>Lulur, pijat dan mandi rempah di sebuah rumah joglo kecil di Yogyakarta. Buka setiap hari, jam 10.00 sampai 20.00.</p>
+    <a class="btn" href="#perawatan">Pilih perawatan</a>
+    <small>Contoh karya portofolio. Usaha ini fiktif.</small>
+  </div>
+  <img src="img/mangkuk.svg" width="640" height="620" alt="Mangkuk tanah liat berisi lulur kunyit, dikelilingi bunga kamboja dan daun">
+</div></section>
+
+<section class="band pilih" id="perawatan"><div class="wrap">
+  <header>
+    <h2>Pilih perawatanmu</h2>
+    <fieldset><legend>Waktu yang kamu punya</legend><div class="chips">
+      <label><input type="radio" name="waktu" id="w-30" value="30"><span>30 menit</span></label>
+      <label><input type="radio" name="waktu" id="w-60" value="60"><span>1 jam</span></label>
+      <label><input type="radio" name="waktu" id="w-all" value="999" checked><span>Santai saja</span></label>
+    </div></fieldset>
+  </header>
+  <div class="duo">
+    <div id="list"></div>
+    <form class="pesan" onsubmit="return false" aria-label="Ringkasan pesanan">
+      <h3>Rencanamu</h3>
+      <div class="f">
+        <label for="tgl">Tanggal<input type="date" id="tgl"></label>
+        <label for="jam">Mulai jam<select id="jam"><option value="10">10.00</option><option value="11">11.00</option><option value="13" selected>13.00</option><option value="15">15.00</option><option value="17">17.00</option><option value="19">19.00</option></select></label>
+      </div>
+      <output id="ringkas"></output>
+      <strong id="total"></strong>
+      <button class="btn" id="salin" type="button" style="margin-top:16px">Salin ringkasan</button>
+      <div role="status" id="info"></div>
+    </form>
+  </div>
+</div></section>
+
+<section class="band bahan" id="bahan"><div class="wrap">
+  <h2>Bahannya bisa kamu temukan di pasar</h2>
+  <div class="tiga">
+    <figure><img src="img/kunyit.svg" alt="Rimpang kunyit"><figcaption><h3>Kunyit</h3><p>Diparut dan dicampur beras tumbuk. Warnanya bisa menempel sebentar di kulit, jadi bawa baju gelap.</p></figcaption></figure>
+    <figure><img src="img/kelapa.svg" alt="Kelapa yang dibelah"><figcaption><h3>Kelapa</h3><p>Santannya untuk rambut, minyaknya untuk pijat. Bilang ke terapis kalau kamu alergi.</p></figcaption></figure>
+    <figure><img src="img/melati.svg" alt="Bunga melati"><figcaption><h3>Melati</h3><p>Ditabur di air mandi supaya wanginya lembut, tanpa pewangi buatan.</p></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band alur" id="alur"><div class="wrap">
+  <h2>Dari datang sampai pulang</h2>
+  <ol>
+    <li><b>Teh hangat</b>Datang 10 menit lebih awal. Ceritakan alergi atau bagian badan yang tidak mau dipijat.</li>
+    <li><b>Ganti kain</b>Kain, handuk dan loker sudah disiapkan. Ruangannya untuk satu orang.</li>
+    <li><b>Perawatan</b>Terapis menanyakan tekanan dan suhu air sebelum mulai.</li>
+    <li><b>Istirahat</b>Duduk dulu di teras. Tidak perlu buru-buru.</li>
+  </ol>
+</div></section>
+
+<section class="band promo" id="promo"><div class="wrap">
+  <h2>Dua paket yang lebih hemat</h2>
+  <article><h3>Paket sore</h3><strong>Rp240.000</strong><p>Lulur kunyit dan mandi rempah, 135 menit. Harga terpisah Rp280.000. Berlaku Senin sampai Kamis.</p><a class="btn" href="#perawatan" data-paket="lulur,rempah">Lihat isinya</a></article>
+  <article><h3>Pijat berdua</h3><strong>Rp220.000</strong><p>Pijat tradisional 60 menit untuk dua orang, di ruangan bersebelahan. Harga terpisah Rp260.000.</p><a class="btn" href="#perawatan" data-paket="pijat">Lihat isinya</a></article>
+</div></section>
+
+<section class="band tanya" id="tanya"><div class="wrap duo">
+  <h2>Yang sering ditanyakan</h2>
+  <div>
+    <details open><summary>Apakah warna kunyit membekas?</summary><p>Bisa tersisa tipis di kulit setelah dibilas dan pudar saat mandi berikutnya. Handuk kami sediakan.</p></details>
+    <details><summary>Bisa pindah jadwal?</summary><p>Bisa, paling lambat 3 jam sebelum jam mulai.</p></details>
+    <details><summary>Terapisnya perempuan atau laki-laki?</summary><p>Ada keduanya. Tulis pilihanmu saat memesan.</p></details>
+    <details><summary>Bayarnya bagaimana?</summary><p>Setelah perawatan selesai, tunai atau QRIS.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><h2>Lulurasa</h2><p>Rumah lulur dan pijat tradisional, untuk satu jam tanpa layar.</p></div>
+  <div><h3>Buka</h3><p>Setiap hari<br>10.00 sampai 20.00</p></div>
+  <div><h3>Alamat</h3><p>Jalan Contoh 12<br>Yogyakarta</p></div>
+  <small>Halaman ini contoh karya portofolio. Nama usaha, alamat, harga dan promo semuanya fiktif, dan tidak ada pesanan yang dikirim.</small>
+</div></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
